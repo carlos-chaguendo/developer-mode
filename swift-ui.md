@@ -8,6 +8,7 @@
 - [The Power of Custom ShapeStyle for SwiftUI Theming](https://freiwald.dev/posts/custom-environment-colors/)
 - [A Hero View Controller Transition in SwiftUI](https://shadowfacts.net/2023/swiftui-hero-transition/)
 - [Theming iOS Apps is No Longer Hard](https://shadowfacts.net/2023/custom-traits/)
+    - [How to use custom UIKit trait in SwiftUI](https://github.com/onmyway133/blog/issues/1013)
 - [Making Friends with AttributeGraph](https://saagarjha.com/blog/2024/02/27/making-friends-with-attributegraph/)
 - [Untangling the AttributeGraph](https://rensbr.eu/blog/swiftui-attribute-graph/)
 	- [SwiftUIViewDebug](https://github.com/OpenSwiftUIProject/SwiftUIViewDebug)
